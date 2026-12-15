@@ -5,3 +5,9 @@
 .env
 .env.*
 !.env.example
+
+# Compiled files
+*.o
+*.a
+*.so
+*.dylib
